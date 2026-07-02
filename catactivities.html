@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: aquamarine;
+            height: 100vh;
+            flex-direction: column;
+
+        }
+        button{
+            margin-top: 50px;
+            width: 150px;
+            height: 50px;
+            /* gap: 10px; */
+            margin: 5px;
+            border-radius: 30px;
+            font-size: large;
+            /* color: white; */
+            cursor: pointer;
+            border: 2px solid;
+            box-shadow: 10px 5px red;
+        }
+        img{
+            width: 500px;
+            height: 400px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img id="cat_activity"src="https://images.pexels.com/photos/1643457/pexels-photo-1643457.jpeg?cs=srgb&dl=pexels-peng-louis-587527-1643457.jpg&fm=jpg" alt="">
+    
+    <div>
+    <button onclick="cateating()">Eat</button>
+    <button onclick="catplaying()">Play</button>
+    <button onclick="catsleeping()">Sleep</button>
+    </div>
+    </div>
+    <script>
+        function cateating(){
+            let item=document.getElementById('cat_activity')
+            item.src="https://media.tenor.com/jkUIHuBYYiEAAAAC/peach-cat-cute.gif"
+            }
+        function catplaying(){
+            let item=document.getElementById('cat_activity')
+            item.src="https://media1.tenor.com/images/023c14edc9147327e1736e177f227f25/tenor.gif?itemid=7183469"
+            }
+        function catsleeping(){
+            let item=document.getElementById('cat_activity')
+            item.src="https://www.bing.com/th/id/OGC.02476ec7b96a2cc6f200fa549b149e16?r=0&o=7&cb=thfvnextfalcon4&pid=1.7&rm=3&rurl=https%3a%2f%2fmedia.giphy.com%2fmedia%2f10zHDq77BLwcy4%2f200.gif&ehk=4jZpw8LmRMbxJ7ln%2bE66tYWt6ki08lIA1a7smonc1VU%3d"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+.c1{
+    border: 2px solid;
+    height: 1000px;
+    width: 1500px;
+    text-align:center;
+    background-color: lightcoral;
+}
+.c2{
+    border: 2px solid;
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;
+    padding: 80px;
+    /* background-color: aliceblue; */
+    /* border-radius: 20px; */
+}
+.c3 img{
+    border: 2px solid;
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;   
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+}
+img{
+    border: 2px solid;
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;
+}
+
