@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box_container{
+            width:70vw;
+            height:70vh;
+            border:5px solid rgb(29, 206, 23);
+            margin-left: 15%;
+            border-radius: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            overflow-y: scroll;
+        }
+        button{
+            width:115px;
+            height:45px;
+            cursor: pointer;
+            border-radius: 50%;
+            /* margin-top: 50px; */
+            margin-bottom: 50px;
+        }
+                #red{
+            box-shadow: 10px 5px red;
+        }
+        #green{
+            box-shadow: 10px 5px green;
+        }
+                #blue{
+            box-shadow: 10px 5px deeppink;
+        }
+        @keyframes bounce{
+            0%{
+                transform: translatey(10px)scale(0.2);
+                /* opacity: 0; */
+            }
+            50%{
+                transform: translatey(10px)scale(1.2);
+                /* opacity: 1;    */
+            }
+            100%{
+                transform: translatey(10px)scale(0);
+                /* opacity: 0;            */
+            }
+
+        }
+        
+    </style>
+</head>
+<body style="text-align: center;padding-top: 5%;">
+    <button id="red" onclick="add_color('red')">red</button>
+    <button id="green" onclick="add_color('green')">green</button>
+    <button  id="blue" onclick="add_color('deeppink')">blue</button>
+    <div id="box_container"></div>
+
+    <script>
+        let color_box=['red','blue','green']
+        
+        function add_color(color){
+            let a=document.getElementById('box_container')
+
+       let box= document.createElement('div')
+       box.style.width='100px'
+       box.style.height='100px'
+       box.style.borderRadius='50%'
+       box.style.background=color
+       box.style.margin='10px'
+       box.style.display='inline-block'
+       box.style.animation='bounce 1s ease'
+       
+
+        a.appendChild(box)
+        }
+        
+    </script>
+</body>
+</html>
